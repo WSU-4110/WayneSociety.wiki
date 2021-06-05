@@ -12,6 +12,7 @@ Development Stack:
 * Visual Studio Code
 * Live Server
 * Live Share
+* Discord
 
 
 Contributors:
