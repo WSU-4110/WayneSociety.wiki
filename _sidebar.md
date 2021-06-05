@@ -1,6 +1,7 @@
 # Start Here
 * [Home](https://github.com/WSU-4110/WayneSociety/wiki)
 * [Readme](https://github.com/WSU-4110/WayneSociety/blob/master/README.md)
+* [Installation Readme](https://github.com/WSU-4110/WayneSociety/blob/master/Installation.md)
 
 # Sprint Plans
 [Sprint 1](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1)
