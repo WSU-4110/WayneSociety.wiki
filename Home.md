@@ -9,6 +9,9 @@ Development Stack:
 * Pthon
 * Flask
 * SQLite
+* Visual Studio Code
+* Live Server
+* Live Share
 
 
 Contributors:
