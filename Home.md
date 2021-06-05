@@ -2,6 +2,15 @@ Welcome to the WayneSociety wiki!
 
 ---
 
+Development Stack:
+* HTML
+* CSS
+* JavaScript
+* Pthon
+* Flask
+* SQLite
+
+
 Contributors:
 ---
 * Priyam Amin
