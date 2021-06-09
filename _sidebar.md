@@ -11,7 +11,7 @@
 
 # Scrum Meetings
 * [6/5/2021](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1-Meeting-(6-5-2021))
-* [6/5/2021](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1-Meeting-(6-5-2021))
+* [6/9/2021](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1-Meeting-(6-9-2021))
 
 # Misc
 * [SRS Document](https://github.com/WSU-4110/WayneSociety/blob/Caleb-Backend-Branch/WayneSocietySRS.pdf)
