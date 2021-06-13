@@ -10,6 +10,9 @@
 
 # Contributors: 
 * Ashraf Uddin
+* Priyam Amin
+* Caleb Obi
+* Nathan Herskovitz
 * Emran Rahman
 * Anush Rajam
 
