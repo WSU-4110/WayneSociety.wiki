@@ -16,3 +16,4 @@
 
 # Misc
 * [SRS Document](https://github.com/WSU-4110/WayneSociety/blob/Caleb-Backend-Branch/WayneSocietySRS.pdf)
+* [PowerPoint Document](https://github.com/WSU-4110/WayneSociety/blob/master/WayneSocietyPowerPoint.pdf)
