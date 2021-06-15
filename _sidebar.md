@@ -5,6 +5,7 @@
 
 # Sprint Plans
 [Sprint 1](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1)
+[Sprint 2](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-2)
 
 
 # Sprint Retrospectives
