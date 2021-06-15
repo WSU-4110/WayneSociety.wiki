@@ -1,12 +1,11 @@
 # Meeting Details
 * Go Over Group Assignment (UML Design/USECASE)
-* Distribute Work among Member
-* Discuss UML Diagram Plan
+* Talk about our presentation 2
 
 
 
 
-# Duration: 45 Minutes
+# Duration: 30 Minutes
 
 
 # Contributors: 
