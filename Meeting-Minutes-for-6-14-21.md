@@ -22,7 +22,6 @@
 * Ashraf Uddin: Food webpage for Wayne Society + Implementation work
 * Priyam Amin: Home page and Jobs page for Wayne Society + Implementation work
 * Caleb Obi : Backend, login and sign up for Wayne Society + Implementation work 
-* Nathan Herskovitz: UML DESIGN/USECASE for Wayne Society + Implementation work 
-* Priyam Amin: UML DESIGN/USECASE for Wayne Society + Implementation work 
-* Emran Rahman: UML DESIGN/USECASE for Wayne Society + Implementation work 
-* Anush Rajma: UML DESIGN/USECASE for Wayne Society + Implementation work 
+* Nathan Herskovitz: Service page for Wayne Society + Implementation work 
+* Emran Rahman: Attractions page for Wayne Society + Implementation work 
+* Anush Rajma: About Us page for Wayne Society + Implementation work 
