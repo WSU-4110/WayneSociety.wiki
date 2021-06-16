@@ -15,3 +15,6 @@
 * Implement Strong Password Functionality
 * Implement Email Validation and confirmation Functionality
 * Stretch Task (Migration from SQLite to remote database (e.g Firebase Firestore etc...)
+
+# Sprint 2 Dev
+
