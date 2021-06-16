@@ -1,4 +1,17 @@
 # Sprint 2
 ---
+
 [Sprint Planning Board](https://github.com/WSU-4110/WayneSociety/projects/1)
 
+# Main Objectives
+### Front-End Dev
+* WayneSociety running on Flask + Backend Only, no single HTML and CSS rendering
+* Implement contents for all categories Page (e.g Events, Food, etc...). 
+* Implement About Us Page
+
+ 
+### Back-End Dev
+* Implement Password Reset Functionality
+* Implement Strong Password Functionality
+* Implement Email Validation and confirmation Functionality
+* Stretch Task (Migration from SQLite to remote database (e.g Firebase Firestore etc...)
