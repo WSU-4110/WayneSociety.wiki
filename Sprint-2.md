@@ -16,5 +16,12 @@
 * Implement Email Validation and confirmation Functionality
 * Stretch Task (Migration from SQLite to remote database (e.g Firebase Firestore etc...)
 
-# Sprint 2 Dev
+# Sprint 2 Dev Work Distribution
+* Ashraf Uddin: Continue Foods UI Implementation
+* Priyam Amin: Home Page + Jobs UI Implementation
+* Caleb Obi: Welcome Page + About Us Page + Backend
+* Nathan Herskovitz: Continue Service UI Implementation
+* Emrah Rahman: Finish Attractions UI + Assist with Backend
+* Anush Rajma: Continue Events page UI Implementation
+
 
