@@ -17,4 +17,4 @@
 * Nathan Herskovitz: Service UI Implementation
 * Priyam Amin: Welcome Page and Home Page UI Implementation
 * Emran Rahman: Attractions UI Implementation
-* Anush Rajma: About Us UI Implementation.
+* Anush Rajma: Events UI Implementation.
