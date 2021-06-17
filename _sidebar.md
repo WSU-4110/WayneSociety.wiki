@@ -20,3 +20,4 @@
 # Misc
 * [SRS Document](https://github.com/WSU-4110/WayneSociety/blob/Caleb-Backend-Branch/WayneSocietySRS.pdf)
 * [PowerPoint Document](https://github.com/WSU-4110/WayneSociety/blob/master/WayneSocietyPowerPoint.pdf)
+* [Sprint 1 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Bug-Log-1)
