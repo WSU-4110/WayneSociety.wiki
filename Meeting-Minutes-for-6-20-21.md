@@ -12,7 +12,7 @@
 * Anush Rajam
 # Sprint 2 Dev Work
 * Ashraf Uddin: Foods UI implementation
-* Priyam Amin: Home page and Jobs page UI implentation
+* Priyam Amin: Home page and Jobs page UI implementation
 * Caleb Obi: Backend + Database
 * Nathan Herskovitz: Services UI Implementation
 * Emran Rahman: Attractions UI Implementation
