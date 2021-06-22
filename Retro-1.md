@@ -6,9 +6,10 @@
 ## What went well: 
 * Completed all lab assignments in a timely manner
 * We communicated effectively as a team.
+* We were able to make progress and make sure everyone was on the same page
 
 ## What did not go well:
-* 
+* There was some technical issues which caused a little bit of a delay
 * 
 * 
 
