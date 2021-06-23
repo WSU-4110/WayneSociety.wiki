@@ -10,8 +10,8 @@
 
 ## What did not go well:
 * There was some technical issues which caused a little bit of a delay
-* 
-* 
+* Not much work was done on the categories pages
+* Some of the code pushed to GitHub didn't have any comment and consisted of redundant code that were not been used.
 
 ## What needs to be improved for Sprint 2
 * Participate in more Code Reviews/Pull Request
