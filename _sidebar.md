@@ -17,7 +17,7 @@
 * [6/10/2021](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1-Meeting-(6-10-2021))
 * [6/14/2021](https://github.com/WSU-4110/WayneSociety/wiki/Meeting-Minutes-for-6-14-21)
 * [6/20/2021](https://github.com/WSU-4110/WayneSociety/wiki/Meeting-Minutes-for-6-20-21)
-* [6/23/2021](https://github.com/WSU-4110/WayneSociety/wiki/Meeting-Minutes-for-6-23-21)
+* [6/23/2021](https://github.com/WSU-4110/WayneSociety/wiki/Meeting-Minutes-for-(6-23-21))
 
 # Misc
 * [SRS Document](https://github.com/WSU-4110/WayneSociety/blob/Caleb-Backend-Branch/WayneSocietySRS.pdf)
