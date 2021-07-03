@@ -1,9 +1,9 @@
 # Meeting Details
-* Go Over Assignment 5
-* Went over installing Flask and how to run the entire website
+* Weekly Stand-ups
+* Progress checks on implementation
 
 
-# Duration: 60 Minutes
+# Duration: 40 Minutes
 
 
 # Contributors: 
