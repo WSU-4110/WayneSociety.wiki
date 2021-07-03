@@ -14,7 +14,7 @@
 * Implement Password Reset and forgot Functionality using Flask REST API
 * Implement Strong Password Functionality
 * Implement Email Validation and confirmation Functionality using TWILIO API
-* Stretch Task (Migration from SQLite to remote database (e.g Firebase Firestore etc...)
+
 
 # Sprint 2 Dev Work Distribution
 * Ashraf Uddin: Continue Foods UI Implementation
