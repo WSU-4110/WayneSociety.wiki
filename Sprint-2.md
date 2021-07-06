@@ -5,15 +5,15 @@
 
 # Main Objectives
 ### Front-End Dev
-* WayneSociety running on Flask + Backend Only, no single HTML and CSS rendering
-* Implement contents for all categories Page (e.g Events, Food, etc...). 
-* Implement About Us Page
+* WayneSociety running on Flask + Backend Only, no single HTML and CSS rendering ** Done **
+* Implement contents for all categories Page (e.g Events, Food, etc...).  ** In Progress
+* Implement About Us Page ** Done **
 
  
 ### Back-End Dev
-* Implement Password Reset and forgot Functionality using Flask REST API
-* Implement Strong Password Functionality
-* Implement Email Validation and confirmation Functionality using TWILIO API
+* Implement Password Reset and forgot Functionality using Flask REST API ** Moving over to sprint 3
+* Implement Strong Password Functionality ** Done **
+* Implement Email Validation and confirmation Functionality using TWILIO API ** In Progress **
 
 
 # Sprint 2 Dev Work Distribution
