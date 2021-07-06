@@ -10,6 +10,7 @@
 
 # Sprint Retrospectives
 * [Sprint 1 Retro](https://github.com/WSU-4110/WayneSociety/wiki/Retro-1)
+* [Sprint 2 Retro](https://github.com/WSU-4110/WayneSociety/wiki/Retro-2)
 
 # Scrum Meetings
 * [6/5/2021](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-1-Meeting-(6-5-2021))
