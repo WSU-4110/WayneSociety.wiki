@@ -5,7 +5,8 @@
 
 # Main Objectives
 ### Front-End Dev
-
+* Fix Navigation not centering
+* Delete All Venv and use only one
 
 
  
