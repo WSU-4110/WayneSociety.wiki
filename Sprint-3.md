@@ -1,4 +1,4 @@
-# Sprint 2
+# Sprint 3
 ---
 
 [Sprint Planning Board](https://github.com/WSU-4110/WayneSociety/projects/1)
@@ -12,4 +12,4 @@
 
 
 
-# Sprint 2 Dev Work Distribution
+# Sprint 3 Dev Work Distribution
