@@ -7,8 +7,15 @@
 ### Front-End Dev
 
 
+
  
 ### Back-End Dev
+* Hosting and Deployment
+* Email Confirmation 
+
+### Testing 
+* Using Python Unittest
+* Using JEST to test all javascript components
 
 
 
