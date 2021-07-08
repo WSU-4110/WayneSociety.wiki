@@ -1,13 +1,12 @@
-# Sprint 3
----
+
 
 [Sprint Planning Board](https://github.com/WSU-4110/WayneSociety/projects/1)
 
 # Main Objectives
-## Finish up all HTML and CSS Implementation
+* Finish up all HTML and CSS Implementation
 * Start Testing all functional components
 * Website should be deployed and hosted for demo 3
-* Implement Jobs and Apply Jobs
+* Implement Jobs and Apply for Jobs
 
 ### Front-End Dev
 * Fix Navigation not centering
