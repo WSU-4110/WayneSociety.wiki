@@ -26,6 +26,6 @@
 # Misc
 * [SRS Document](https://github.com/WSU-4110/WayneSociety/blob/master/Product_Planning/WayneSocietySRS.pdf)
 * [PowerPoint Document](https://github.com/WSU-4110/WayneSociety/blob/master/Product_Planning/WayneSocietyPowerPoint.pdf)
-* [Architecture Design] (https://github.com/WSU-4110/WayneSociety/blob/master/Product_Planning/WayneSocietyPowerPoint.pdf)
+* [Architecture Design](https://github.com/WSU-4110/WayneSociety/blob/master/Product_Planning/WayneSocietyPowerPoint.pdf)
 * [Sprint 1 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Bug-Log-1)
 * [Sprint 2 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-2-Bug)
