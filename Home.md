@@ -13,6 +13,7 @@ Development Stack:
 * Live Server
 * Live Share
 * Discord
+* Heroku
 
 
 Contributors:
