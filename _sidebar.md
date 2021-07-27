@@ -33,4 +33,4 @@
 * [Sprint 1 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Bug-Log-1)
 * [Sprint 2 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-2-Bug)
 * [Sprint 3 Bug Log](https://github.com/WSU-4110/WayneSociety/wiki/Sprint-3-Bug)
-* [Product Backlog]()
+* [Product Backlog](https://github.com/WSU-4110/WayneSociety/wiki/Product-Backlog)
