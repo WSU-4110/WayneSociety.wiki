@@ -11,5 +11,5 @@
 * The HTML pages were not completely finished.
 
 
-## What needs to be improved for Sprint 2
+## What needs to be improved for Sprint 3
 * We need to wrap up the HTML, so we can focus on more things.
