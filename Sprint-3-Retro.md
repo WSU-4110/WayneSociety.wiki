@@ -9,4 +9,3 @@
 ## What did not go well:
 
 
-## What needs to be improved for Sprint 2
